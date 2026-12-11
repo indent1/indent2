@@ -43771,9 +43771,9 @@
       }
     ]
   },
-  "599cde0bd35e0fc3db0848a1dfeeb4f3": {
-    "created_at": "2026-12-10 06:43:38",
-    "latest_trade_date": "2026-12-09",
+  "960a8186eeb4d05332381c09d6d6175f": {
+    "created_at": "2026-12-11 08:34:55",
+    "latest_trade_date": "2026-12-10",
     "status": "OK",
     "stock_list": [
       {
@@ -44114,7 +44114,7 @@
         ]
       },
       {
-        "name": "龙江交通",
+        "name": "XD龙江交",
         "code": "601188",
         "symbol": "sh601188",
         "times": 6,
